@@ -1,0 +1,151 @@
+== <b>TRABALHO DA DISCIPLINA DE IHC – INTERAÇÃO HUMANO COMPUTADOR</b> ==
+
+=== <b>INTEGRANTES:</b> ===
+
+* Gabriela de Athayde Duboc Bahia
+* Jorge Wilton Duboc Bahia
+=== <b>DEFINIÇÃO DO PROBLEMA</b> ===
+
+Site a ser analisado para o Projeto de Revisão: https://www.sabin.com.br/
+===<b>1. DESCRIÇÃO DO WEBSITE</b> ===
+
+: O website escolhido para a realização do trabalho pertence à empresa Sabin Medicina Diagnóstica (https://www.sabin.com.br/) e oferece informações sobre exames laboratoriais e serviços, convênios, unidades de atendimento no país, informativos sobre o Sabin e uma seção de perguntas frequentes. 
+
+: O website apresenta como principal objetivo a prestação de serviços como agendamentos, visualização de resultados de exames, venda online de produtos e informativos adicionais acerca de exames laboratoriais.
+
+: A interação com o usuário se faz através de um menu lateral agrupado por categorias, de formulários para prestação de serviços domiciliares ou agendamentos,  de interface gráfica e de dispositivos apontadores com o mouse (manipulação direta), além de um chat online para sanar eventuais dúvidas.
+
+=== <b>2. METODOLOGIA DE ANÁLISE</b> ===
+
+: O trabalho de avaliação do website foi realizado conjuntamente por ambos os componentes do grupo no período de 05 a 16/04/2021, 1 hora por dia, à tarde, conforme pode ser observado na Tabela 1.
+
+<div style = “text-align: center;”> <b>Tabela 1. </b> Cronograma de execução de atividades</div>
+{| class=”wikitable”
+|-
+| <b>Integrante</b> || <b>Atividade</b> || <b>Data</b>
+|-
+| Jorge Bahia || Definição do site a ser analisado || 05/04/2021
+|-
+| Gabriela Bahia || Descrição do website em alto nível – estudo do site || 06/04/2021
+|-
+| Jorge Bahia || Complementação e ajustes da descrição do website em alto nível || 08/04/2021
+|-
+| Jorge Bahia || Descrição do website – visão geral || 09/04/2021
+|-
+| Jorge Bahia || Metodologia de análise || 12/04/2021
+|-
+| Gabriela Bahia || Complementação e ajustes da descrição do website e metodologia de análise || 13/04/2021
+|-
+| Gabriela Bahia e Jorge Bahia || Desenvolvimento da descrição do website || 14/04 a 15/04/2021
+|-
+| Gabriela Bahia e Jorge Bahia || Arquitetura e Comentários || 16/04/2021
+|-
+| Gabriela Bahia || Transcrição do texto para linguagem wiki || 17/04/2021
+|-
+| Jorge Bahia || Verificação e correção do texto || 17/04/2021
+|}
+
+: A metodologia aplicada foi basicamente a navegação por todas as opções disponibilizadas no website, observando os padrões de segurança, marca e logotipo da empresa, padrões de apresentação das cores, fundos de tela e fontes de escrita utilizadas, navegabilidade, encadeamento e organização das opções.	A navegação mostrou-se bastante intuitiva e conduz de forma muito fácil à satisfação de necessidades de utilização de serviços e elucidação de dúvidas. 
+
+: Para a visualização dos serviços fornecidos pelo site e sua área nicho foi observado o menu superior, composto por seis opções - caixa de seleção da unidade da federação, seleção de tipo de usuário (cliente, médico, empresa ou pesquisador), exames e serviços, convênios, unidades de atendimento, informações institucionais e perguntas frequentes.
+
+: Para a identificação dos benefícios e aplicações que auxiliam o usuário, foi realizada a navegação por todas as opções disponíveis do site, visando identificar os pontos positivos de acesso às informações e serviços prestados. Além disso, foi realizada uma pesquisa no website do Google a respeito da importância dos serviços fornecidos pela empresa Sabin para os usuários.
+
+=== <b>3. DESCRIÇÃO DO WEBSITE</b> ===
+
+==== <b>3.1 Visão Geral</b> ====
+
+: O site oferece listas de serviços de marcação de exames e análise clínica, exames de imagem, vacinas e serviços laboratoriais para empresas, categorizados em abas específicas para clientes, médicos, empresas e pesquisadores, além de conteúdos informativos, técnicos e científicos, núcleo de apoio à pesquisa e loja virtual. 
+
+: A navegação pelo site pode ocorrer por meio do menu de acesso superior ou por meio dos cards, com botões de atalho para os principais serviços disponíveis (Figura 1).
+
+ 
+[[Imagem: Sabin.jpeg| Site Sabin]]
+<div style = “text-align: center;”> <b> Figura 1. </b>Navegação pelo website do Sabin </div>
+<div style =”text-align:center; ”> Fonte: https://www.sabin.com.br/ (2021) </div>
+
+: Pode-se interagir também por meio de um chat online, localizado no canto inferior direito e realizar pesquisas sobre determinado tema por meio do ícone de pesquisa, localizado no canto superior direito.
+
+==== <b>3.2 Facilidade de uso</b> ====
+
+: O design de interface do website auxilia na facilidade e experiência do usuário em interagir com os serviços disponíveis, pois apresenta uma solução intuitiva e amigável com ícones e textos informativos e sucintos.  Além de apresentar bons padrões de usabilidade, o site também fornece a acessibilidade, característica que permite ao usuário acessar o site de qualquer tipo de aparelho com acesso à internet (site responsivo).
+
+: Os resultados de exames podem ser obtidos por opção específica, mediante informação de usuário e senha, sempre fornecidos no primeiro atendimento do cliente, na coleta presencial de material na unidade escolhida. Verifica-se que o mesmo usuário e senha podem ser utilizados para novos acessos para obtenção de resultados de exames posteriores. Entretanto, caso desejado, pode-se obter novo código de usuário e senha por ocasião de nova coleta de material. Os exames possuem histórico e são apresentados por data de realização e profissional de medicina requerente, e dispõem de gráficos de linhas comparativos de resultados anteriores e atual, além de informações sobre os limites abaixo, acima e de normalidade, além obviamente do resultado obtido em cada exame, e presta auxílio para o diagnóstico do profissional de medicina. A vida do usuário é bastante facilitada nos aspectos de consultar e escolher as unidades que prestam o serviço de que necessita, tabela de preços e convênios atendidos, marcação prévia de atendimento, resultados diretamente no site, sem necessidade de deslocamentos.
+
+: O agendamento de atendimento móvel, também é bastante facilitado, uma vez que basta o usuário preencher um formulário e encaminhar ao Sabin para que eles agendem o serviço retornando contato.
+
+====<b> 3.3 Lista de features</b> ====
+
+:O website do Sabin oferece os seguintes exames e serviços:
+* Análises clínicas
+*# Relação de exames;
+*# Solicitação de orçamento;
+*# Formulários para envio de amostras.
+
+* Imagem
+*# Lista de exames.
+
+* Vacinas
+*# Serviço de vacinação;
+*# Lista de vacinas (público e privado);
+*# Calendário de vacinação.
+
+* Serviços para empresas
+*# Ações de saúde;
+*# Saúde na empresa;
+*# Coleta e vacinas em empresas;
+*# Sabin prime check-up executivo.
+
+* Agendamentos
+*# Serviços domiciliares;
+*# Pré-cadastro de exames.
+
+*Loja online para compra de produtos.
+
+==== <b>3.4 Aplicações e benefícios </b>====
+
+:O laboratório oferece serviços de alto padrão de qualidade, com várias certificações nacionais e internacionais. Seu nicho de mercado é o público em geral, comunidade médica, empresas e pesquisadores.
+
+: Os benefícios na utilização dos serviços fornecidos pelo Sabin estão na comodidade de agendamento e visualização de resultados sem sair de casa; possibilidade de acesso aos exames a qualquer hora e lugar; constitui um serviço essencial a saúde, logo a disponibilidade de acesso e visualização da tabela de preços facilita e pode ser um diferencial para escolha do laboratório na realização de exames.
+
+==== <b>3.5 Área/nicho</b> ====
+
+: A área principal da empresa Sabin é a realização de exames laboratoriais, serviço fundamental para diagnóstico de doenças e acompanhamento da saúde do ser humano. 
+
+=== <b> 4. ARQUITETURA</b> ===
+
+: O site foi concebido considerando uma hierarquia de informação entre as páginas (arquitetura da informação). Dessa forma, a página inicial apresenta os conteúdos macros, e com atalhos dos conteúdos mais acessados, e as páginas secundárias apresentam os conteúdos micros das informações desejadas.
+
+: A arquitetura utilizada constitui-se de um servidor HTTP com certificado SSL (secure socket layers) habilitado para criptografar transferência de dados para o servidor, fornecendo mais segurança ao usuário para inserção de dados pessoais no website.
+
+: A interface do site foi criada por meio de linguagem de marcação HMTL associada ao CSS, utilizada para melhorar a representação visual do site (formatação). Já a linguagem de programação foi realizada por meio do Javascript.
+
+: Na linguagem de marcação HTML, o site está estruturado com o head (cabeçalho) e o body (corpo do site). A linguagem definida foi o “pt-br” (português do Brasil). 
+
+: No head destacaram-se:
+
+* A tag meta content =”IE=Edge” http-equiv = “X-UA-Compatible” exclusiva para configuração da página a ser renderizada no Internet Explorer em versão mais antiga, uma vez que ele não suporta o HTML5.
+
+* A tag meta charset = “utf-8” o qual define o padrão Unicode, podendo representar qualquer caractere de qualquer idioma.
+
+* A tag meta content que define as palavras chaves do site, tais como: exames, vírus, precisão, vacina adulto, hemograma etc.
+
+* A tag meta content que apresenta os links do facebook e páginas do próprio site. 
+
+* Links definindo a imagem de favorito do site (favicon), fontes do google e estilos css.
+
+: No body destacaram-se:
+
+* A presença do framework bootstrap, que utiliza componentes pré-construídos para auxiliar na formatação do site.
+
+* A utilização de diversas divs, com criação de navmenus, cards, containers etc.
+
+* Footer (rodapé) que apresenta uma lista não ordenada com links de acesso para exames, sobre o sabin, fale conosco etc. 
+
+: O site deve apresentar um datacenter próprio para armazenamento das informações dos usuários considerando o porte da empresa.
+
+
+=== <b>5. COMENTÁRIOS</b> ===
+
+: A qualidade do serviço prestado via website atende às expectativas, se mostrando de fácil acesso e intuição para solução dos problemas. 
+
